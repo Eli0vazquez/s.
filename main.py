@@ -525,3 +525,4 @@ de datos de cosméticos (1,472 productos).
 if __name__ == "__main__":
     app = GlamApp()
     app.mainloop()
+
