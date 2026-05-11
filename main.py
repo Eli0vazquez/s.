@@ -1,3 +1,10 @@
+# coding: utf-8
+# =========================================================
+#   GLAM DATA ANALYZER  -  by Eli Vazquez
+#   Ciencia de Datos - Prof. Angel Suaste
+#   Librerias: tkinter, pandas, matplotlib, openpyxl
+# =========================================================
+
 import tkinter as tk
 from tkinter import ttk, messagebox, filedialog
 import pandas as pd
@@ -10,7 +17,7 @@ from openpyxl.styles import Font, PatternFill, Alignment
 import numpy as np
 import os, sys
 
-# Paleta baddie
+# colores
 BG        = "#0d0d0d"
 SURFACE   = "#1a1a1a"
 CARD      = "#222222"
@@ -195,7 +202,7 @@ class GlamApp(tk.Tk):
         nb.add(tab_comp, text="  Comparar ⚖️  ")
         self._build_comparator(tab_comp)
 
-    # ── Tabla principal ───────────────────────────────────
+    # ── Tabla principal
     def _build_table(self, parent):
         cols = ("Label", "Brand", "Name", "Price", "Rank")
         frame = tk.Frame(parent, bg=BG)
